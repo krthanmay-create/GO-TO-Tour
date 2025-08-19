@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tourist World</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Page 1 -->
+  <div id="page1" class="page active">
+    <h1>Welcome to Tourist World</h1>
+    <form id="searchForm">
+      <input type="text" id="destinationInput" placeholder="Search destinations..." required />
+    </form>
+    <br />
+    <button id="goTripBtn" type="button" onclick="goToPage2()">Go to Trip</button>
+  </div>
+
+  <!-- Page 2 -->
+  <div id="page2" class="page">
+    <h1>Plan Your Trip</h1>
+    <form id="tripForm">
+      <label>Trip Start Date:</label><br />
+      <input type="date" id="tripDate" required /><br />
+
+      <label>Select Vehicle:</label><br />
+      <select id="vehicle" required>
+        <option value="">--Choose Vehicle--</option>
+        <option value="Car">Car - ₹2000/day</option>
+        <option value="Bike">Bike - ₹800/day</option>
+        <option value="Bus">Bus - ₹5000/day</option>
+      </select><br />
+
+      <label>Number of Days:</label><br />
+      <input type="number" id="tripDays" min="1" max="30" required /><br />
+
+      <button type="submit">Continue</button>
+    </form>
+  </div>
+
+  <!-- Page 3 -->
+  <div id="page3" class="page">
+    <h1>Your Trip Schedule</h1>
+    <div id="scheduleContainer"></div>
+    <button type="button" onclick="goToPage1()">Start Over</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
